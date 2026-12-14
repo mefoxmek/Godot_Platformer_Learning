@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://boys670sd4nln"]
 
 [ext_resource type="PackedScene" uid="uid://bydjkvuty85r5" path="res://Scenes/player.tscn" id="1_jjgbg"]
+[ext_resource type="Script" uid="uid://hayy2odux07" path="res://Scripts/camra_controller.gd" id="2_bo1nx"]
 
 [node name="Main" type="Node" unique_id=545739797]
 
@@ -16,5 +17,8 @@ size = Vector3(6, 1, 6)
 [node name="Player" parent="Game" unique_id=61108508 instance=ExtResource("1_jjgbg")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2, 0)
 
-[node name="Camera3D" type="Camera3D" parent="Game/Player" unique_id=716611052]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 4.5113173)
+[node name="Camra Controller" type="Node" parent="Game" unique_id=374908983 node_paths=PackedStringArray("player")]
+script = ExtResource("2_bo1nx")
+player = NodePath("../Player")
+
+[node name="Camera3D" type="Camera3D" parent="Game/Camra Controller" unique_id=1285273826]
