@@ -15,3 +15,9 @@ shape = SubResource("CapsuleShape3D_anlsp")
 transform = Transform3D(0.215, 0, 0, 0, 0.215, 0, 0, 0, 0.215, 0, 0, 0)
 billboard = 1
 texture = ExtResource("2_6t5aa")
+
+[node name="CameraPivotPoint" type="Node3D" parent="." unique_id=2079504668]
+transform = Transform3D(1, 0, 0, 0, 1.0000001, 0, 0, 0, 1.0000001, 0, 0, 0)
+
+[node name="Camera" type="Camera3D" parent="CameraPivotPoint" unique_id=223061681]
+transform = Transform3D(-1, 6.540921e-08, -1.3609323e-07, 6.540921e-08, 1, 0, 1.3609323e-07, 0, -1, -1.6690834e-07, 0, -3)
